@@ -1,16 +1,19 @@
-## Hi there 👋
+# Mehmet Cihangiroğlu
 
-<!--
-**chngr758/chngr758** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software QA & Test Automation | Java, Selenium WebDriver, Cucumber, JUnit**
 
-Here are some ideas to get you started:
+I have a background in computer programming and computer education. My portfolio includes Java browser test exercises, a team project using Cucumber and Selenium, and practice with Jenkins pipelines.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+| Project | What it demonstrates |
+| --- | --- |
+| [CucumberSeleniumTeam3](https://github.com/chngr758/CucumberSeleniumTeam3) | Browser test automation in a team project using Cucumber and Selenium WebDriver. |
+| [CWJunitSeleniumLast](https://github.com/chngr758/CWJunitSeleniumLast) | Java browser testing exercises with JUnit and Selenium WebDriver. |
+| [AmazonTestWorks](https://github.com/chngr758/AmazonTestWorks) | Java web testing practice using Amazon as the test site. |
+| [jenkinsfile-pipeline-project](https://github.com/chngr758/jenkinsfile-pipeline-project) | Practice defining a continuous integration pipeline with Jenkins. |
+
+## Education
+
+- **Selçuk University** — Computer Programming
+- **Çukurova University** — Computer Education

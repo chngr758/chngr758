@@ -11,6 +11,7 @@ I have a background in computer programming and computer education. Through Clar
 - **Behavior-driven development (BDD):** Cucumber and Gherkin scenarios
 - **API testing:** API testing exercises
 - **Continuous integration (CI):** Jenkins pipelines
+- **Serverless computing:** AWS Lambda
 
 ## Selected projects
 
